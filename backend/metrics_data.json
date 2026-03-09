@@ -1,0 +1,1333 @@
+[
+  {
+    "requestId": "fee94055-957c-4e49-b065-3c85b38f3d57",
+    "interactionId": "ac603599-e5a8-45e6-a1aa-ea082a1a575e",
+    "timestamp": "2026-03-09T04:27:43.281Z",
+    "apiType": "tts",
+    "responseTime": 3651,
+    "status": "success",
+    "originalText": "\"A\" is an indefinite article used before singular, count nouns that begin with a consonant sound. It means \"one\" or \"any one.\" For example, \"a cat\" or \"a house.\""
+  },
+  {
+    "requestId": "ac603599-e5a8-45e6-a1aa-ea082a1a575e",
+    "interactionId": "ac603599-e5a8-45e6-a1aa-ea082a1a575e",
+    "timestamp": "2026-03-09T04:27:39.610Z",
+    "apiType": "chat",
+    "responseTime": 2252,
+    "status": "success"
+  },
+  {
+    "requestId": "3165b3b9-9ed1-43b0-b641-ef0a778b47e8",
+    "interactionId": "3678f88d-98d9-43cf-8fec-122bb2c9d8e2",
+    "timestamp": "2026-03-09T04:01:19.894Z",
+    "apiType": "tts",
+    "responseTime": 3268,
+    "status": "success",
+    "originalText": "\"A\" is an indefinite article used before singular, count nouns that begin with a consonant sound. It means \"one\" or \"any one.\" For example, \"a cat\" or \"a house.\""
+  },
+  {
+    "requestId": "3678f88d-98d9-43cf-8fec-122bb2c9d8e2",
+    "interactionId": "3678f88d-98d9-43cf-8fec-122bb2c9d8e2",
+    "timestamp": "2026-03-09T04:01:16.611Z",
+    "apiType": "chat",
+    "responseTime": 1687,
+    "status": "success"
+  },
+  {
+    "requestId": "ed6c94eb-a6c1-43ff-8025-677b3874b78a",
+    "interactionId": "3c807ece-6d81-4583-b0b7-60cb7747e558",
+    "timestamp": "2026-03-09T03:57:11.746Z",
+    "apiType": "tts",
+    "responseTime": 1719,
+    "status": "success",
+    "originalText": "Sorry, I cannot help with that."
+  },
+  {
+    "requestId": "3c807ece-6d81-4583-b0b7-60cb7747e558",
+    "interactionId": "3c807ece-6d81-4583-b0b7-60cb7747e558",
+    "timestamp": "2026-03-09T03:57:10.013Z",
+    "apiType": "chat",
+    "responseTime": 3868,
+    "status": "success"
+  },
+  {
+    "requestId": "e6ab729b-0885-4098-9b33-7bba19608ef0",
+    "interactionId": "418c04b9-4945-4a6c-989b-2ceb2e1eb5f8",
+    "timestamp": "2026-03-09T03:56:57.626Z",
+    "apiType": "tts",
+    "responseTime": 1727,
+    "status": "success",
+    "originalText": "Sorry, I cannot help with that."
+  },
+  {
+    "requestId": "418c04b9-4945-4a6c-989b-2ceb2e1eb5f8",
+    "interactionId": "418c04b9-4945-4a6c-989b-2ceb2e1eb5f8",
+    "timestamp": "2026-03-09T03:56:55.887Z",
+    "apiType": "chat",
+    "responseTime": 2315,
+    "status": "success"
+  },
+  {
+    "requestId": "28dfa7e5-1fcd-4f5a-be4d-d983d33a1e4e",
+    "interactionId": "61707dca-44e5-494c-89b0-981be0b19654",
+    "timestamp": "2026-03-09T03:56:32.745Z",
+    "apiType": "tts",
+    "responseTime": 5980,
+    "status": "success",
+    "originalText": "RAG stands for Retrieval-Augmented Generation. It is an AI framework that enhances large language models (LLMs) by retrieving relevant information from an external knowledge base. This allows the LLM to generate more accurate, current, and contextually rich responses by grounding its output in factual data."
+  },
+  {
+    "requestId": "61707dca-44e5-494c-89b0-981be0b19654",
+    "interactionId": "61707dca-44e5-494c-89b0-981be0b19654",
+    "timestamp": "2026-03-09T03:56:26.754Z",
+    "apiType": "chat",
+    "responseTime": 2116,
+    "status": "success"
+  },
+  {
+    "requestId": "4c8d0a63-6320-4a3d-8a03-eea4346cb6db",
+    "interactionId": "044275c0-0a47-4499-b8f5-ea7e6b308679",
+    "timestamp": "2026-03-09T03:55:10.301Z",
+    "apiType": "tts",
+    "responseTime": 10274,
+    "status": "success",
+    "originalText": "Artificial intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. The goal is to enable computers to perform tasks that typically require human cognition."
+  },
+  {
+    "requestId": "044275c0-0a47-4499-b8f5-ea7e6b308679",
+    "interactionId": "044275c0-0a47-4499-b8f5-ea7e6b308679",
+    "timestamp": "2026-03-09T03:55:00.010Z",
+    "apiType": "chat",
+    "responseTime": 2298,
+    "status": "success"
+  },
+  {
+    "requestId": "afb14cac-8a43-49fc-9b4c-db2e44809aa1",
+    "timestamp": "2026-03-09T03:50:02.960Z",
+    "apiType": "tts",
+    "responseTime": 2520,
+    "status": "success",
+    "originalText": "Excellent work! A perfect 5/5 on the 'rag' quiz. Your deep understanding truly shines through."
+  },
+  {
+    "requestId": "3771c51b-58a2-4258-bb05-b9418a69cd98",
+    "interactionId": "3771c51b-58a2-4258-bb05-b9418a69cd98",
+    "timestamp": "2026-03-09T03:50:00.426Z",
+    "apiType": "chat",
+    "responseTime": 5170,
+    "status": "success"
+  },
+  {
+    "requestId": "0e55ec1a-a40d-43e1-8c7f-4fbabb0b1205",
+    "timestamp": "2026-03-09T03:49:52.729Z",
+    "apiType": "tts",
+    "responseTime": 3198,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "767457cd-39e7-43d3-9bcb-2b88cfeb34b8",
+    "timestamp": "2026-03-09T03:49:50.187Z",
+    "apiType": "tts",
+    "responseTime": 2176,
+    "status": "success",
+    "originalText": "What is a common practical use for a 'rag' in a household context?"
+  },
+  {
+    "requestId": "3936795b-6c6c-4f89-9608-a8abf20dc7a7",
+    "timestamp": "2026-03-09T03:49:45.494Z",
+    "apiType": "tts",
+    "responseTime": 2060,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "80b73f56-5650-447b-b5cc-37d587f0cf3b",
+    "timestamp": "2026-03-09T03:49:30.533Z",
+    "apiType": "tts",
+    "responseTime": 3942,
+    "status": "success",
+    "originalText": "This question is all about understanding informal British English! You need to identify what the phrase \"the rags\" refers to in everyday usage, particularly in the UK. Think about common expressions and choose the option that best fits. You can do it!"
+  },
+  {
+    "requestId": "c677103b-4411-47fa-91e2-1ecf9e1a494b",
+    "interactionId": "c677103b-4411-47fa-91e2-1ecf9e1a494b",
+    "timestamp": "2026-03-09T03:49:26.585Z",
+    "apiType": "chat",
+    "responseTime": 2338,
+    "status": "success"
+  },
+  {
+    "requestId": "b7956e62-59f5-46e2-8a23-539d7fee1a66",
+    "timestamp": "2026-03-09T03:49:26.477Z",
+    "apiType": "tts",
+    "responseTime": 4537,
+    "status": "success",
+    "originalText": "This question asks you to identify the specific, informal meaning of \"the rags,\" particularly as it's used in British English. Think about what \"rags\" literally are, and how that imagery might be applied metaphorically to one of the given options. You've got this – consider which choice best fits an informal, perhaps slightly derogatory, interpretation!"
+  },
+  {
+    "requestId": "5f19c035-8a98-4aa2-9985-dd03c569b5fa",
+    "interactionId": "5f19c035-8a98-4aa2-9985-dd03c569b5fa",
+    "timestamp": "2026-03-09T03:49:21.923Z",
+    "apiType": "chat",
+    "responseTime": 2397,
+    "status": "success"
+  },
+  {
+    "requestId": "f9d3017d-43fc-414d-8b77-a0717bbfd271",
+    "timestamp": "2026-03-09T03:49:16.369Z",
+    "apiType": "tts",
+    "responseTime": 2170,
+    "status": "success",
+    "originalText": "In informal usage, especially in British English, what might 'the rags' refer to?"
+  },
+  {
+    "requestId": "cd4d2119-ff06-401c-acb4-75bdcafb8da1",
+    "timestamp": "2026-03-09T03:49:11.685Z",
+    "apiType": "tts",
+    "responseTime": 1158,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "66ae86e8-8b1f-4ced-b1c3-e24abc3fce02",
+    "timestamp": "2026-03-09T03:49:08.004Z",
+    "apiType": "tts",
+    "responseTime": 1958,
+    "status": "success",
+    "originalText": "When someone says they are going to 'rag' on their friend, what do they most likely mean?"
+  },
+  {
+    "requestId": "711ae931-b8df-4169-8241-03a6459fcb24",
+    "timestamp": "2026-03-09T03:49:03.527Z",
+    "apiType": "tts",
+    "responseTime": 2087,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "dd8a68d0-88a6-4b03-a62d-33683a0ab3e0",
+    "timestamp": "2026-03-09T03:49:01.036Z",
+    "apiType": "tts",
+    "responseTime": 1877,
+    "status": "success",
+    "originalText": "Which musical genre's name is derived from the word 'rag'?"
+  },
+  {
+    "requestId": "77906183-4e5a-48d0-a041-95e0c7cc1a72",
+    "timestamp": "2026-03-09T03:48:56.643Z",
+    "apiType": "tts",
+    "responseTime": 1318,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "9d09f27d-8c78-48de-bb19-2cfc67d1897d",
+    "timestamp": "2026-03-09T03:48:56.053Z",
+    "apiType": "tts",
+    "responseTime": 1893,
+    "status": "success",
+    "originalText": "What is the most common primary meaning of 'rag' when referring to a physical object?"
+  },
+  {
+    "requestId": "61e62915-471d-4e3d-a1bf-e2f15252b073",
+    "interactionId": "61e62915-471d-4e3d-a1bf-e2f15252b073",
+    "timestamp": "2026-03-09T03:48:54.146Z",
+    "apiType": "chat",
+    "responseTime": 8532,
+    "status": "success"
+  },
+  {
+    "requestId": "b3495276-2530-4d87-9b2b-b3a2b898f88d",
+    "timestamp": "2026-03-09T03:48:53.107Z",
+    "apiType": "tts",
+    "responseTime": 1579,
+    "status": "success",
+    "originalText": "What is the primary function of a 'rag'?"
+  },
+  {
+    "requestId": "056c83fe-55ac-472a-b47f-354b2533b1a7",
+    "interactionId": "056c83fe-55ac-472a-b47f-354b2533b1a7",
+    "timestamp": "2026-03-09T03:48:51.511Z",
+    "apiType": "chat",
+    "responseTime": 5892,
+    "status": "success"
+  },
+  {
+    "requestId": "1ee4ad20-5fd6-47b7-8d41-e56203181d63",
+    "timestamp": "2026-03-09T03:48:20.540Z",
+    "apiType": "tts",
+    "responseTime": 2123,
+    "status": "success",
+    "originalText": "What topic would you like the quiz to be about? You can type it or use your voice."
+  },
+  {
+    "requestId": "60461cc2-e108-45c0-8ca2-32a3173da0e3",
+    "interactionId": "04e55c05-9b45-46da-9330-94b73a98b47c",
+    "timestamp": "2026-03-09T03:48:17.042Z",
+    "apiType": "tts",
+    "responseTime": 3920,
+    "status": "success",
+    "originalText": "Speech is the act of expressing thoughts, feelings, or ideas through vocal sounds. It involves the production of articulated sounds, words, and sentences using the vocal cords and mouth. This allows for verbal communication between individuals."
+  },
+  {
+    "requestId": "04e55c05-9b45-46da-9330-94b73a98b47c",
+    "interactionId": "04e55c05-9b45-46da-9330-94b73a98b47c",
+    "timestamp": "2026-03-09T03:48:13.108Z",
+    "apiType": "chat",
+    "responseTime": 1676,
+    "status": "success"
+  },
+  {
+    "requestId": "ca558adf-3d66-41db-8d30-4cf36fb7e103",
+    "interactionId": "e3eb4f59-6952-4197-a189-1ec1df310c41",
+    "timestamp": "2026-03-09T03:47:55.986Z",
+    "apiType": "tts",
+    "responseTime": 4067,
+    "status": "success",
+    "originalText": "RAG stands for Retrieval Augmented Generation. It's an AI framework that enhances large language models by retrieving facts from an external knowledge base. This helps the model generate more accurate, relevant, and current responses by grounding them in specific data."
+  },
+  {
+    "requestId": "e3eb4f59-6952-4197-a189-1ec1df310c41",
+    "interactionId": "e3eb4f59-6952-4197-a189-1ec1df310c41",
+    "timestamp": "2026-03-09T03:47:51.910Z",
+    "apiType": "chat",
+    "responseTime": 1778,
+    "status": "success"
+  },
+  {
+    "requestId": "f4c41d21-6d4b-44f4-a14c-a0d6adb9cef6",
+    "timestamp": "2026-03-09T03:47:32.459Z",
+    "apiType": "tts",
+    "responseTime": 4697,
+    "status": "success",
+    "originalText": "My score of 2/5 on the \"Any topic in drag?\" quiz indicates I clearly need to deepen my understanding of the subject matter. I'll review the material further to improve."
+  },
+  {
+    "requestId": "98058f7e-bf9b-4740-baa6-5faf29a7432b",
+    "interactionId": "98058f7e-bf9b-4740-baa6-5faf29a7432b",
+    "timestamp": "2026-03-09T03:47:27.751Z",
+    "apiType": "chat",
+    "responseTime": 3621,
+    "status": "success"
+  },
+  {
+    "requestId": "539e06be-7af2-4d45-b6aa-d85a0c6f3e5d",
+    "timestamp": "2026-03-09T03:47:21.615Z",
+    "apiType": "tts",
+    "responseTime": 3300,
+    "status": "success",
+    "originalText": "Incorrect. The correct answer is D. Lip-syncing to recorded music."
+  },
+  {
+    "requestId": "31136185-275b-4382-ab16-74cf643b64ce",
+    "timestamp": "2026-03-09T03:47:16.898Z",
+    "apiType": "tts",
+    "responseTime": 1873,
+    "status": "success",
+    "originalText": "Which of the following is a common and iconic performance element in a drag show?"
+  },
+  {
+    "requestId": "236eb8e5-350f-4e45-891b-f771b37c57e7",
+    "timestamp": "2026-03-09T03:47:12.491Z",
+    "apiType": "tts",
+    "responseTime": 1172,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "12f1904d-b412-4347-8d23-11d5afbb059f",
+    "timestamp": "2026-03-09T03:47:11.263Z",
+    "apiType": "tts",
+    "responseTime": 1956,
+    "status": "success",
+    "originalText": "What is a 'bio-queen' (sometimes called a 'hyperqueen') in drag culture?"
+  },
+  {
+    "requestId": "5a8d69bc-39e4-407b-b0d8-b4814b76fcb3",
+    "timestamp": "2026-03-09T03:47:06.778Z",
+    "apiType": "tts",
+    "responseTime": 2020,
+    "status": "success",
+    "originalText": "Incorrect. The correct answer is B. To subtly insult or criticize someone."
+  },
+  {
+    "requestId": "2ebefb30-244b-4461-bc5a-f4dce17cc1ee",
+    "timestamp": "2026-03-09T03:47:01.639Z",
+    "apiType": "tts",
+    "responseTime": 1771,
+    "status": "success",
+    "originalText": "In drag terminology, what does it mean to 'throw shade'?"
+  },
+  {
+    "requestId": "6e881b82-e04f-4c1f-a496-699ba361ae99",
+    "timestamp": "2026-03-09T03:46:57.332Z",
+    "apiType": "tts",
+    "responseTime": 1796,
+    "status": "success",
+    "originalText": "Incorrect. The correct answer is D. RuPaul."
+  },
+  {
+    "requestId": "0523f04e-d8d1-4b2a-847a-24a904ca45c7",
+    "timestamp": "2026-03-09T03:46:53.549Z",
+    "apiType": "tts",
+    "responseTime": 2477,
+    "status": "success",
+    "originalText": "Who is widely credited with bringing drag into mainstream television with their successful reality competition show?"
+  },
+  {
+    "requestId": "3b4a6cdb-8a04-4d3a-9c34-514574aef3bb",
+    "timestamp": "2026-03-09T03:46:48.539Z",
+    "apiType": "tts",
+    "responseTime": 1014,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "cf667020-86df-4fd9-bb8a-631286c707ac",
+    "timestamp": "2026-03-09T03:46:47.317Z",
+    "apiType": "tts",
+    "responseTime": 2863,
+    "status": "success",
+    "originalText": "The origin of the word 'drag' in relation to performance is often attributed to theatre slang from what historical period, referring to the long skirts men wore on stage?"
+  },
+  {
+    "requestId": "8380cf88-5305-43ea-87b9-d4465dddbd2b",
+    "timestamp": "2026-03-09T03:46:47.301Z",
+    "apiType": "tts",
+    "responseTime": 2234,
+    "status": "success",
+    "originalText": "Which historical theory is often cited as the origin of the term 'drag' in theatrical contexts?"
+  },
+  {
+    "requestId": "fac2dfa5-c64f-448e-a4c0-a3e26c9783db",
+    "interactionId": "fac2dfa5-c64f-448e-a4c0-a3e26c9783db",
+    "timestamp": "2026-03-09T03:46:45.048Z",
+    "apiType": "chat",
+    "responseTime": 8984,
+    "status": "success"
+  },
+  {
+    "requestId": "2fd2355d-787b-4297-a48e-d192655a2feb",
+    "interactionId": "2fd2355d-787b-4297-a48e-d192655a2feb",
+    "timestamp": "2026-03-09T03:46:44.433Z",
+    "apiType": "chat",
+    "responseTime": 8361,
+    "status": "success"
+  },
+  {
+    "requestId": "fdfebeb3-49c3-42a4-bee7-692421d0833e",
+    "timestamp": "2026-03-09T03:46:15.867Z",
+    "apiType": "tts",
+    "responseTime": 1991,
+    "status": "success",
+    "originalText": "What topic would you like the quiz to be about? You can type it or use your voice."
+  },
+  {
+    "requestId": "82821e7f-ac83-40d6-a0bb-4f25384b6ec1",
+    "interactionId": "9a18a4a2-fedb-4a9f-a590-247dafb8da2e",
+    "timestamp": "2026-03-09T03:46:11.661Z",
+    "apiType": "tts",
+    "responseTime": 1857,
+    "status": "success",
+    "originalText": "Sorry, I cannot help with that."
+  },
+  {
+    "requestId": "9a18a4a2-fedb-4a9f-a590-247dafb8da2e",
+    "interactionId": "9a18a4a2-fedb-4a9f-a590-247dafb8da2e",
+    "timestamp": "2026-03-09T03:46:09.787Z",
+    "apiType": "chat",
+    "responseTime": 1512,
+    "status": "success"
+  },
+  {
+    "requestId": "2285e229-aed4-42b4-a37d-c4ade2e3b3c3",
+    "interactionId": "574db08a-6519-4b7f-a93c-727691435cee",
+    "timestamp": "2026-03-09T03:46:02.783Z",
+    "apiType": "tts",
+    "responseTime": 3239,
+    "status": "success",
+    "originalText": "Drag is a force that opposes the motion of an object through a fluid, like air or water. It acts parallel to the direction of flow and opposite to the object's velocity. This resistance slows the object down."
+  },
+  {
+    "requestId": "574db08a-6519-4b7f-a93c-727691435cee",
+    "interactionId": "574db08a-6519-4b7f-a93c-727691435cee",
+    "timestamp": "2026-03-09T03:45:59.536Z",
+    "apiType": "chat",
+    "responseTime": 1493,
+    "status": "success"
+  },
+  {
+    "requestId": "99d3dbac-899c-45bf-9434-4250d01e5233",
+    "interactionId": "5b4719ee-3ed3-4898-a325-a5b740baaa1a",
+    "timestamp": "2026-03-09T03:45:52.313Z",
+    "apiType": "tts",
+    "responseTime": 4755,
+    "status": "success",
+    "originalText": "AI, or Artificial Intelligence, is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, problem-solving, perception, and language understanding. The goal is to enable machines to perform tasks that typically require human cognition."
+  },
+  {
+    "requestId": "5b4719ee-3ed3-4898-a325-a5b740baaa1a",
+    "interactionId": "5b4719ee-3ed3-4898-a325-a5b740baaa1a",
+    "timestamp": "2026-03-09T03:45:47.545Z",
+    "apiType": "chat",
+    "responseTime": 1795,
+    "status": "success"
+  },
+  {
+    "requestId": "d441746e-baff-46f4-9b61-ee2d1f17c1f6",
+    "interactionId": "20132e5e-49db-4be8-96ea-b7117599de27",
+    "timestamp": "2026-03-09T03:45:45.244Z",
+    "apiType": "tts",
+    "responseTime": 3484,
+    "status": "success",
+    "originalText": "Drag is a force that opposes the motion of an object through a fluid, like air or water. It acts parallel to the direction of flow and opposite to the object's velocity. This resistance slows the object down."
+  },
+  {
+    "requestId": "20132e5e-49db-4be8-96ea-b7117599de27",
+    "interactionId": "20132e5e-49db-4be8-96ea-b7117599de27",
+    "timestamp": "2026-03-09T03:45:41.753Z",
+    "apiType": "chat",
+    "responseTime": 1472,
+    "status": "success"
+  },
+  {
+    "requestId": "2fa521d6-be92-457f-8fd8-51433b69e674",
+    "interactionId": "3f706bbb-51a1-4755-a681-757ea8f9d547",
+    "timestamp": "2026-03-09T03:45:38.866Z",
+    "apiType": "tts",
+    "responseTime": 1829,
+    "status": "success",
+    "originalText": "Sorry, I cannot help with that."
+  },
+  {
+    "requestId": "3f706bbb-51a1-4755-a681-757ea8f9d547",
+    "interactionId": "3f706bbb-51a1-4755-a681-757ea8f9d547",
+    "timestamp": "2026-03-09T03:45:37.023Z",
+    "apiType": "chat",
+    "responseTime": 1785,
+    "status": "success"
+  },
+  {
+    "requestId": "e617a0bd-b5b6-4d99-b3bb-0405b320325c",
+    "interactionId": "0f884219-0f80-45f6-8612-9d1784f93c33",
+    "timestamp": "2026-03-09T03:44:42.784Z",
+    "apiType": "tts",
+    "responseTime": 3719,
+    "status": "success",
+    "originalText": "RAG's flow begins with a user query. This query is used to retrieve relevant information from an external knowledge base. This retrieved data then augments the user's prompt, which is fed to the language model for generating a final, informed response."
+  },
+  {
+    "requestId": "0f884219-0f80-45f6-8612-9d1784f93c33",
+    "interactionId": "0f884219-0f80-45f6-8612-9d1784f93c33",
+    "timestamp": "2026-03-09T03:44:39.054Z",
+    "apiType": "chat",
+    "responseTime": 1603,
+    "status": "success"
+  },
+  {
+    "requestId": "7f1a667d-e630-4915-a962-0c84262b0df0",
+    "interactionId": "69d46cb3-7043-42fe-ad37-b2217d7ed1b5",
+    "timestamp": "2026-03-09T03:44:30.470Z",
+    "apiType": "tts",
+    "responseTime": 4756,
+    "status": "success",
+    "originalText": "RAG (Retrieval-Augmented Generation) is an AI framework that enhances large language models by retrieving factual information from an external knowledge base. It uses this retrieved data to generate more accurate and up-to-date responses. This process helps reduce hallucinations and grounds the model's output in verifiable information."
+  },
+  {
+    "requestId": "69d46cb3-7043-42fe-ad37-b2217d7ed1b5",
+    "interactionId": "69d46cb3-7043-42fe-ad37-b2217d7ed1b5",
+    "timestamp": "2026-03-09T03:44:25.703Z",
+    "apiType": "chat",
+    "responseTime": 2288,
+    "status": "success"
+  },
+  {
+    "requestId": "ec73884f-f526-499d-a1cd-ca1b17dd1042",
+    "interactionId": "b4b93a3c-df54-424b-838c-bb3e301767af",
+    "timestamp": "2026-03-09T03:44:17.386Z",
+    "apiType": "tts",
+    "responseTime": 5044,
+    "status": "success",
+    "originalText": "AI (Artificial Intelligence) refers to the simulation of human intelligence in machines programmed to think like humans and mimic their actions. It involves technologies like machine learning, natural language processing, and computer vision. The goal is to enable machines to learn, problem-solve, and make decisions autonomously."
+  },
+  {
+    "requestId": "b4b93a3c-df54-424b-838c-bb3e301767af",
+    "interactionId": "b4b93a3c-df54-424b-838c-bb3e301767af",
+    "timestamp": "2026-03-09T03:44:12.324Z",
+    "apiType": "chat",
+    "responseTime": 1374,
+    "status": "success"
+  },
+  {
+    "requestId": "5ad063b0-d1dd-409b-b33b-1fd56b0c341c",
+    "timestamp": "2026-03-09T03:44:03.366Z",
+    "apiType": "tts",
+    "responseTime": 1733,
+    "status": "success",
+    "originalText": "What is the primary function of the question 'What is?'?"
+  },
+  {
+    "requestId": "d8773994-445e-43d1-a3ee-e6d8b76f9bca",
+    "timestamp": "2026-03-09T03:44:03.358Z",
+    "apiType": "tts",
+    "responseTime": 1698,
+    "status": "success",
+    "originalText": "What is the primary purpose of asking a 'What is?' question?"
+  },
+  {
+    "requestId": "f5b1f87a-2c6a-48db-8388-1db5183c5408",
+    "interactionId": "f5b1f87a-2c6a-48db-8388-1db5183c5408",
+    "timestamp": "2026-03-09T03:44:01.644Z",
+    "apiType": "chat",
+    "responseTime": 6377,
+    "status": "success"
+  },
+  {
+    "requestId": "104f513e-d07b-415e-9ff4-29048e0f0de2",
+    "interactionId": "104f513e-d07b-415e-9ff4-29048e0f0de2",
+    "timestamp": "2026-03-09T03:44:01.611Z",
+    "apiType": "chat",
+    "responseTime": 6339,
+    "status": "success"
+  },
+  {
+    "requestId": "efe6e568-fdd9-40a2-98c4-5d64b462b4c2",
+    "timestamp": "2026-03-09T03:43:35.939Z",
+    "apiType": "tts",
+    "responseTime": 2107,
+    "status": "success",
+    "originalText": "In the context of an object moving through a fluid (like air or water), what is 'drag'?"
+  },
+  {
+    "requestId": "16e9a8de-44b9-477c-9f3f-ac753261bd1d",
+    "interactionId": "16e9a8de-44b9-477c-9f3f-ac753261bd1d",
+    "timestamp": "2026-03-09T03:43:33.813Z",
+    "apiType": "chat",
+    "responseTime": 7923,
+    "status": "success"
+  },
+  {
+    "requestId": "2dc5595c-96e6-4f63-806e-9759713877a5",
+    "timestamp": "2026-03-09T03:43:31.302Z",
+    "apiType": "tts",
+    "responseTime": 2862,
+    "status": "success",
+    "originalText": "Wonderful job on the \"Drag, drag.\" quiz! A 4/5 is an excellent score and shows a very strong understanding. Keep up the great work!"
+  },
+  {
+    "requestId": "6a0f655c-64a3-4a3a-8824-a19fa325d1fc",
+    "interactionId": "6a0f655c-64a3-4a3a-8824-a19fa325d1fc",
+    "timestamp": "2026-03-09T03:43:28.432Z",
+    "apiType": "chat",
+    "responseTime": 4176,
+    "status": "success"
+  },
+  {
+    "requestId": "0850bfb1-b83f-4058-810e-ae50b112add6",
+    "timestamp": "2026-03-09T03:43:21.737Z",
+    "apiType": "tts",
+    "responseTime": 1384,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "60f7cc00-7d1b-4997-99bd-47c4a054b47d",
+    "timestamp": "2026-03-09T03:43:18.607Z",
+    "apiType": "tts",
+    "responseTime": 2508,
+    "status": "success",
+    "originalText": "The component of drag caused by differences in pressure between the front and rear of an object moving through a fluid is known as:"
+  },
+  {
+    "requestId": "56224154-c5d9-47e8-86c1-22a7e5e1a7e7",
+    "timestamp": "2026-03-09T03:43:13.591Z",
+    "apiType": "tts",
+    "responseTime": 1235,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "fd53f8de-cb79-4fac-b145-851eb3aaf1d0",
+    "timestamp": "2026-03-09T03:43:11.741Z",
+    "apiType": "tts",
+    "responseTime": 2482,
+    "status": "success",
+    "originalText": "What design principle is primarily employed to reduce drag on vehicles, aircraft, and swimmers?"
+  },
+  {
+    "requestId": "3676ea3b-ac09-4004-a617-7177fa5f8d7e",
+    "timestamp": "2026-03-09T03:43:06.728Z",
+    "apiType": "tts",
+    "responseTime": 2403,
+    "status": "success",
+    "originalText": "Incorrect. The correct answer is The object's speed.."
+  },
+  {
+    "requestId": "d840a7a3-153a-46fb-a830-964640c62133",
+    "timestamp": "2026-03-09T03:37:46.825Z",
+    "apiType": "tts",
+    "responseTime": 2391,
+    "status": "success",
+    "originalText": "Increasing which of the following factors would most significantly increase the drag force on an object moving through a fluid?"
+  },
+  {
+    "requestId": "3dafafce-4e7c-4445-a5ad-0830a9753707",
+    "timestamp": "2026-03-09T03:37:41.913Z",
+    "apiType": "tts",
+    "responseTime": 2036,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "3725d193-357a-4413-af12-a389becd2cfa",
+    "timestamp": "2026-03-09T03:37:30.939Z",
+    "apiType": "tts",
+    "responseTime": 2492,
+    "status": "success",
+    "originalText": "Which of the following factors significantly influences the amount of aerodynamic drag an object experiences?"
+  },
+  {
+    "requestId": "86b25f3b-662f-46a3-a0c4-8973ac07ecbc",
+    "timestamp": "2026-03-09T03:37:27.879Z",
+    "apiType": "tts",
+    "responseTime": 2637,
+    "status": "success",
+    "originalText": "What is the primary definition of 'drag' in the context of physics and fluid dynamics?"
+  },
+  {
+    "requestId": "f2be6709-bdb8-406d-a20b-26f280110d5f",
+    "timestamp": "2026-03-09T03:37:25.930Z",
+    "apiType": "tts",
+    "responseTime": 1177,
+    "status": "success",
+    "originalText": "Correct!"
+  },
+  {
+    "requestId": "8fdee2e0-e385-4b2d-a358-143f0b37194f",
+    "interactionId": "8fdee2e0-e385-4b2d-a358-143f0b37194f",
+    "timestamp": "2026-03-09T03:37:25.231Z",
+    "apiType": "chat",
+    "responseTime": 10459,
+    "status": "success"
+  },
+  {
+    "requestId": "cc5db5a3-0f6a-4145-8ee0-1831cac9c298",
+    "timestamp": "2026-03-09T03:37:23.168Z",
+    "apiType": "tts",
+    "responseTime": 2369,
+    "status": "success",
+    "originalText": "What is 'drag' in the context of an object moving through a fluid (like air or water)?"
+  },
+  {
+    "requestId": "51fdddee-759c-4b67-9355-2ed110b0afb5",
+    "interactionId": "51fdddee-759c-4b67-9355-2ed110b0afb5",
+    "timestamp": "2026-03-09T03:37:20.793Z",
+    "apiType": "chat",
+    "responseTime": 6025,
+    "status": "success"
+  },
+  {
+    "requestId": "5256be4e-e0b0-4abd-ae3c-257680e42778",
+    "timestamp": "2026-03-09T03:37:00.742Z",
+    "apiType": "tts",
+    "responseTime": 2348,
+    "status": "success",
+    "originalText": "In the context of physics, what does the term 'drag' refer to?"
+  },
+  {
+    "requestId": "92505d55-bb45-4e28-98fd-7e38e79b8e27",
+    "timestamp": "2026-03-09T03:36:59.824Z",
+    "apiType": "tts",
+    "responseTime": 1947,
+    "status": "success",
+    "originalText": "In physics, which force opposes the motion of an object through a fluid such as air or water?"
+  },
+  {
+    "requestId": "3b9061b4-28f5-40ee-b50a-01e503f15c5e",
+    "interactionId": "3b9061b4-28f5-40ee-b50a-01e503f15c5e",
+    "timestamp": "2026-03-09T03:36:58.383Z",
+    "apiType": "chat",
+    "responseTime": 11112,
+    "status": "success"
+  },
+  {
+    "requestId": "5dc61ad8-9355-422d-99a5-f16f0c23a494",
+    "interactionId": "5dc61ad8-9355-422d-99a5-f16f0c23a494",
+    "timestamp": "2026-03-09T03:36:57.871Z",
+    "apiType": "chat",
+    "responseTime": 10615,
+    "status": "success"
+  },
+  {
+    "requestId": "902d1800-0422-4d04-9cb6-e7f3028d2ef6",
+    "timestamp": "2026-03-09T03:36:28.307Z",
+    "apiType": "tts",
+    "responseTime": 2219,
+    "status": "success",
+    "originalText": "What topic would you like the quiz to be about? You can type it or use your voice."
+  },
+  {
+    "requestId": "724148e6-f604-4624-bd0c-5126fea136fe",
+    "interactionId": "8691f20f-9ffa-47d0-b643-9b0d975b4492",
+    "timestamp": "2026-03-09T03:36:22.909Z",
+    "apiType": "tts",
+    "responseTime": 5453,
+    "status": "success",
+    "originalText": "AI (Artificial Intelligence) refers to the simulation of human intelligence in machines programmed to think like humans and mimic their actions. It encompasses machine learning, deep learning, natural language processing, and other technologies. AI enables systems to learn from experience, adapt to new inputs, and perform human-like tasks."
+  },
+  {
+    "requestId": "8691f20f-9ffa-47d0-b643-9b0d975b4492",
+    "interactionId": "8691f20f-9ffa-47d0-b643-9b0d975b4492",
+    "timestamp": "2026-03-09T03:36:17.443Z",
+    "apiType": "chat",
+    "responseTime": 2680,
+    "status": "success"
+  },
+  {
+    "requestId": "1760042b-65c3-4635-bff6-34b653037193",
+    "interactionId": "597fbad9-55a7-4fda-a2a4-1bc6c092f2ea",
+    "timestamp": "2026-03-09T03:36:08.634Z",
+    "apiType": "tts",
+    "responseTime": 4302,
+    "status": "success",
+    "originalText": "LLM stands for Large Language Model. It is a type of artificial intelligence program trained on massive amounts of text data to understand, generate, and process human language. LLMs can perform various tasks like translation, summarization, and answering questions."
+  },
+  {
+    "requestId": "597fbad9-55a7-4fda-a2a4-1bc6c092f2ea",
+    "interactionId": "597fbad9-55a7-4fda-a2a4-1bc6c092f2ea",
+    "timestamp": "2026-03-09T03:36:04.323Z",
+    "apiType": "chat",
+    "responseTime": 1867,
+    "status": "success"
+  },
+  {
+    "requestId": "66190eda-5503-44cf-8970-5b269ac8b8db",
+    "interactionId": "2e04d920-06e7-44fa-83f9-d70c4a0e8c0c",
+    "timestamp": "2026-03-09T03:35:45.947Z",
+    "apiType": "tts",
+    "responseTime": 1439,
+    "status": "success",
+    "originalText": "Sorry, I cannot help with that."
+  },
+  {
+    "requestId": "2e04d920-06e7-44fa-83f9-d70c4a0e8c0c",
+    "interactionId": "2e04d920-06e7-44fa-83f9-d70c4a0e8c0c",
+    "timestamp": "2026-03-09T03:35:44.499Z",
+    "apiType": "chat",
+    "responseTime": 1719,
+    "status": "success"
+  },
+  {
+    "requestId": "d2f701c1-6936-483a-91f2-c026a746e2dc",
+    "timestamp": "2026-03-09T03:31:26.377Z",
+    "apiType": "tts",
+    "responseTime": 3232,
+    "status": "success",
+    "originalText": "Excellent! A perfect 5/5 on \"What is?\" truly makes me proud. The quiz was clear, concise, and effectively affirmed the foundational knowledge."
+  },
+  {
+    "requestId": "ff227bbc-bb2d-4090-888d-2200c4256764",
+    "interactionId": "ff227bbc-bb2d-4090-888d-2200c4256764",
+    "timestamp": "2026-03-09T03:31:23.134Z",
+    "apiType": "chat",
+    "responseTime": 2249,
+    "status": "success"
+  },
+  {
+    "requestId": "ee1e75c7-7225-4aae-b741-5674a544c499",
+    "timestamp": "2026-03-09T03:31:20.564Z",
+    "apiType": "tts",
+    "responseTime": 3074,
+    "status": "success",
+    "originalText": "The question 'What is truth?' is an example of 'What is?' applied to an abstract concept. This type of inquiry aims to establish its:"
+  },
+  {
+    "requestId": "486bd49e-f64a-4f99-b424-ee91e49127ed",
+    "timestamp": "2026-03-09T03:31:16.265Z",
+    "apiType": "tts",
+    "responseTime": 1765,
+    "status": "success",
+    "originalText": "Successfully answering 'What is X?' typically provides:"
+  },
+  {
+    "requestId": "04b549d2-719b-48fa-988f-5ce736a4467a",
+    "timestamp": "2026-03-09T03:31:13.642Z",
+    "apiType": "tts",
+    "responseTime": 2119,
+    "status": "success",
+    "originalText": "When someone asks 'What is that?', they are most often trying to identify:"
+  },
+  {
+    "requestId": "2ac3f5c7-4ca5-4dd7-9f1e-d40449817616",
+    "timestamp": "2026-03-09T03:31:10.625Z",
+    "apiType": "tts",
+    "responseTime": 2480,
+    "status": "success",
+    "originalText": "In philosophical inquiry, the question 'What is being?' is a central concern of which branch?"
+  },
+  {
+    "requestId": "c02241a2-7664-4eab-9263-1a47403ed074",
+    "timestamp": "2026-03-09T03:31:07.555Z",
+    "apiType": "tts",
+    "responseTime": 2314,
+    "status": "success",
+    "originalText": "What is the primary purpose of asking the question 'What is X?'?"
+  },
+  {
+    "requestId": "fd319905-725a-4fa1-914a-4afb1ba01f14",
+    "timestamp": "2026-03-09T03:31:06.841Z",
+    "apiType": "tts",
+    "responseTime": 2712,
+    "status": "success",
+    "originalText": "What is the primary function of the interrogative phrase 'What is...?'"
+  },
+  {
+    "requestId": "c1edec29-cfc7-4bdb-9d18-cdbf98839545",
+    "interactionId": "c1edec29-cfc7-4bdb-9d18-cdbf98839545",
+    "timestamp": "2026-03-09T03:31:05.229Z",
+    "apiType": "chat",
+    "responseTime": 9425,
+    "status": "success"
+  },
+  {
+    "requestId": "c4b8cad9-0a88-4d59-8420-cb424435806b",
+    "interactionId": "c4b8cad9-0a88-4d59-8420-cb424435806b",
+    "timestamp": "2026-03-09T03:31:04.122Z",
+    "apiType": "chat",
+    "responseTime": 8326,
+    "status": "success"
+  },
+  {
+    "requestId": "c9d83b4c-179a-446a-85bf-b5bddab8a6e2",
+    "timestamp": "2026-03-09T03:30:52.773Z",
+    "apiType": "tts",
+    "responseTime": 3314,
+    "status": "success",
+    "originalText": "What topic would you like the quiz to be about? You can type it or use your voice."
+  },
+  {
+    "requestId": "d9f4efd9-d68a-4094-8f58-ac49d1ace7eb",
+    "interactionId": "828cfd79-673e-4d14-a5af-28ecde34d942",
+    "timestamp": "2026-03-09T03:30:42.824Z",
+    "apiType": "tts",
+    "responseTime": 5714,
+    "status": "success",
+    "originalText": "RAG (Retrieval-Augmented Generation) is an AI framework that enhances large language models (LLMs) by retrieving relevant information from a knowledge base before generating a response. This allows the model to produce more accurate and up-to-date answers by grounding its output in external data. It helps mitigate hallucination and provides specific, verifiable information."
+  },
+  {
+    "requestId": "828cfd79-673e-4d14-a5af-28ecde34d942",
+    "interactionId": "828cfd79-673e-4d14-a5af-28ecde34d942",
+    "timestamp": "2026-03-09T03:30:37.102Z",
+    "apiType": "chat",
+    "responseTime": 4303,
+    "status": "success"
+  },
+  {
+    "requestId": "77ba8bec-f614-4758-b640-ee59b8f3dabd",
+    "interactionId": "c2143b14-9f98-4dca-93ed-89870e536b92",
+    "timestamp": "2026-03-09T03:30:23.939Z",
+    "apiType": "tts",
+    "responseTime": 1780,
+    "status": "success",
+    "originalText": "Sorry, I cannot help with that."
+  },
+  {
+    "requestId": "c2143b14-9f98-4dca-93ed-89870e536b92",
+    "interactionId": "c2143b14-9f98-4dca-93ed-89870e536b92",
+    "timestamp": "2026-03-09T03:30:22.151Z",
+    "apiType": "chat",
+    "responseTime": 2595,
+    "status": "success"
+  },
+  {
+    "requestId": "7d5345e9-dc35-4f52-aa76-d3da9c915ea4",
+    "interactionId": "7cc79411-6ab5-4a9c-9849-6635c0d2c2a3",
+    "timestamp": "2026-03-09T03:29:57.425Z",
+    "apiType": "tts",
+    "responseTime": 4397,
+    "status": "success",
+    "originalText": "AI (Artificial Intelligence) refers to the simulation of human intelligence in machines programmed to think like humans and mimic their actions. It encompasses machine learning, deep learning, natural language processing, and other technologies. AI enables systems to learn from experience, adapt to new inputs, and perform human-like tasks."
+  },
+  {
+    "requestId": "7cc79411-6ab5-4a9c-9849-6635c0d2c2a3",
+    "interactionId": "7cc79411-6ab5-4a9c-9849-6635c0d2c2a3",
+    "timestamp": "2026-03-09T03:29:53.018Z",
+    "apiType": "chat",
+    "responseTime": 1255,
+    "status": "success"
+  },
+  {
+    "requestId": "7d2c1d5f-8f16-4a64-a632-8dc649ec5cc6",
+    "interactionId": "122fdd63-ae6c-47c9-9fba-17c46ea5fdd4",
+    "timestamp": "2026-03-09T03:29:47.799Z",
+    "apiType": "tts",
+    "responseTime": 5282,
+    "status": "success",
+    "originalText": "Dragon usually refers to **Dragon NaturallySpeaking**, a well-known speech recognition software developed by Nuance Communications. It allows users to control computers and dictate text using their voice, converting spoken words into written text or commands. This technology falls under the broader umbrella of artificial intelligence and natural language processing."
+  },
+  {
+    "requestId": "122fdd63-ae6c-47c9-9fba-17c46ea5fdd4",
+    "interactionId": "122fdd63-ae6c-47c9-9fba-17c46ea5fdd4",
+    "timestamp": "2026-03-09T03:29:42.504Z",
+    "apiType": "chat",
+    "responseTime": 3333,
+    "status": "success"
+  },
+  {
+    "requestId": "9ce07f49-63e1-40e9-b190-7624f8c6e193",
+    "interactionId": "7bcde059-5cc5-4ec8-b0e7-0284ec165ce7",
+    "timestamp": "2026-03-09T03:28:57.101Z",
+    "apiType": "tts",
+    "responseTime": 5770,
+    "status": "success",
+    "originalText": "RAG (Retrieval-Augmented Generation) is an AI framework that enhances large language models (LLMs) by retrieving relevant information from a knowledge base before generating a response. This allows the model to produce more accurate and up-to-date answers by grounding its output in external data. It helps mitigate hallucination and provides specific, verifiable information."
+  },
+  {
+    "requestId": "7bcde059-5cc5-4ec8-b0e7-0284ec165ce7",
+    "interactionId": "7bcde059-5cc5-4ec8-b0e7-0284ec165ce7",
+    "timestamp": "2026-03-09T03:28:51.320Z",
+    "apiType": "chat",
+    "responseTime": 2089,
+    "status": "success"
+  },
+  {
+    "requestId": "180807e8-9941-44f6-b158-1ce21471936a",
+    "interactionId": "0a572b8e-5e77-4712-8b59-ded65e2c6908",
+    "timestamp": "2026-03-09T03:27:49.416Z",
+    "apiType": "tts",
+    "responseTime": 5216,
+    "status": "success",
+    "originalText": "AI (Artificial Intelligence) refers to the simulation of human intelligence in machines programmed to think like humans and mimic their actions. It encompasses machine learning, deep learning, natural language processing, and other technologies. AI enables systems to learn from experience, adapt to new inputs, and perform human-like tasks."
+  },
+  {
+    "requestId": "0a572b8e-5e77-4712-8b59-ded65e2c6908",
+    "interactionId": "0a572b8e-5e77-4712-8b59-ded65e2c6908",
+    "timestamp": "2026-03-09T03:27:44.192Z",
+    "apiType": "chat",
+    "responseTime": 2431,
+    "status": "success"
+  },
+  {
+    "requestId": "15839217-307a-488b-872a-e9e088399deb",
+    "timestamp": "2026-03-09T03:27:27.273Z",
+    "apiType": "tts",
+    "responseTime": 3455,
+    "status": "success",
+    "originalText": "Bharath here. A 2/5 on the AI quiz shows I definitely have a lot more ground to cover in understanding the subject. It's a good motivator to study harder!"
+  },
+  {
+    "requestId": "0623f164-57b6-46b4-9e74-3705016dde89",
+    "interactionId": "0623f164-57b6-46b4-9e74-3705016dde89",
+    "timestamp": "2026-03-09T03:27:23.807Z",
+    "apiType": "chat",
+    "responseTime": 3357,
+    "status": "success"
+  },
+  {
+    "requestId": "b775a3e4-2348-4c2a-8bf7-03201f8c538d",
+    "timestamp": "2026-03-09T03:27:18.806Z",
+    "apiType": "tts",
+    "responseTime": 1896,
+    "status": "success",
+    "originalText": "What is 'Deep Learning' primarily based on?"
+  },
+  {
+    "requestId": "f8220371-f3bd-4446-9c1e-22c0960a92b5",
+    "timestamp": "2026-03-09T03:27:15.938Z",
+    "apiType": "tts",
+    "responseTime": 2129,
+    "status": "success",
+    "originalText": "Which of these is a common application of AI in everyday life?"
+  },
+  {
+    "requestId": "6de8cc46-235f-4f66-9171-40e2312ece7c",
+    "timestamp": "2026-03-09T03:27:13.320Z",
+    "apiType": "tts",
+    "responseTime": 1984,
+    "status": "success",
+    "originalText": "What is the primary purpose of the Turing Test?"
+  },
+  {
+    "requestId": "2af030cf-5263-4964-993b-8e1e12f0ebb9",
+    "timestamp": "2026-03-09T03:27:12.128Z",
+    "apiType": "tts",
+    "responseTime": 3369,
+    "status": "success",
+    "originalText": "Which of the following is a subfield of Artificial Intelligence that enables systems to learn from data without explicit programming?"
+  },
+  {
+    "requestId": "e37cb8c0-8364-4f0b-8d20-3f1db34d450d",
+    "timestamp": "2026-03-09T03:27:07.042Z",
+    "apiType": "tts",
+    "responseTime": 1763,
+    "status": "success",
+    "originalText": "What does the acronym AI stand for?"
+  },
+  {
+    "requestId": "5fd22e36-35cc-43e2-9b7f-12975cc51e3a",
+    "timestamp": "2026-03-09T03:27:06.747Z",
+    "apiType": "tts",
+    "responseTime": 1865,
+    "status": "success",
+    "originalText": "What does AI primarily stand for?"
+  },
+  {
+    "requestId": "e8d42347-57a3-4ee7-841a-044067f83324",
+    "interactionId": "e8d42347-57a3-4ee7-841a-044067f83324",
+    "timestamp": "2026-03-09T03:27:05.270Z",
+    "apiType": "chat",
+    "responseTime": 6245,
+    "status": "success"
+  },
+  {
+    "requestId": "f0f77ec3-0123-46f9-b138-0befc1217b3b",
+    "interactionId": "f0f77ec3-0123-46f9-b138-0befc1217b3b",
+    "timestamp": "2026-03-09T03:27:04.869Z",
+    "apiType": "chat",
+    "responseTime": 5858,
+    "status": "success"
+  },
+  {
+    "requestId": "f1f67410-647b-4d20-ba33-6e4cdbd91a07",
+    "timestamp": "2026-03-09T03:26:43.417Z",
+    "apiType": "tts",
+    "responseTime": 3378,
+    "status": "success",
+    "originalText": "What topic would you like the quiz to be about? You can type it or use your voice."
+  },
+  {
+    "requestId": "f940cb9b-288f-4c39-8f0e-be1adf2ee03b",
+    "timestamp": "2026-03-08T13:36:06.307Z",
+    "apiType": "tts",
+    "responseTime": 2325,
+    "status": "success",
+    "originalText": "What topic would you like the quiz to be about? You can type it or use your voice."
+  },
+  {
+    "requestId": "6ee7648e-eacf-4199-9261-bed8075040c2",
+    "timestamp": "2026-03-08T13:35:55.984Z",
+    "apiType": "tts",
+    "responseTime": 3017,
+    "status": "success",
+    "originalText": "My score of 2/5 on the \"In time and work\" quiz indicates a clear need for improvement in these concepts. I will focus on understanding the fundamentals better for next time."
+  },
+  {
+    "requestId": "98accb6a-d7a4-4fb0-a5be-5fe946af8822",
+    "interactionId": "98accb6a-d7a4-4fb0-a5be-5fe946af8822",
+    "timestamp": "2026-03-08T13:35:52.953Z",
+    "apiType": "chat",
+    "responseTime": 5746,
+    "status": "success"
+  },
+  {
+    "requestId": "fc7f251c-8a56-46d2-86f1-93343b3359c1",
+    "timestamp": "2026-03-08T13:35:47.461Z",
+    "apiType": "tts",
+    "responseTime": 4157,
+    "status": "success",
+    "originalText": "A alone can do a piece of work in 6 days and B alone in 8 days. A and B undertook to do it for ₹3200. With the help of C, they completed the work in 3 days. What is C's share of the money?"
+  },
+  {
+    "requestId": "08f35bcf-7f1f-49d4-abef-bfd41e42b3fc",
+    "timestamp": "2026-03-08T13:35:37.070Z",
+    "apiType": "tts",
+    "responseTime": 3017,
+    "status": "success",
+    "originalText": "Pipe A can fill a tank in 20 hours, and Pipe B can empty it in 30 hours. If both pipes are opened simultaneously, in how many hours will the tank be filled?"
+  },
+  {
+    "requestId": "edb36070-5c0c-4ff6-a215-8efbbfdd4ff2",
+    "timestamp": "2026-03-08T13:35:33.430Z",
+    "apiType": "tts",
+    "responseTime": 3936,
+    "status": "success",
+    "originalText": "A and B together can do a piece of work in 12 days. B and C together can do it in 15 days. C and A together can do it in 20 days. In how many days can A, B, and C together complete the work?"
+  },
+  {
+    "requestId": "586f3fc5-4b2e-48a0-b4a7-89faa912d8d9",
+    "timestamp": "2026-03-08T13:35:22.303Z",
+    "apiType": "tts",
+    "responseTime": 3245,
+    "status": "success",
+    "originalText": "10 men can complete a piece of work in 15 days. If 5 more men join them, in how many days will the work be completed?"
+  },
+  {
+    "requestId": "6f76d0f5-1b74-4b78-9789-f61df0d1f118",
+    "timestamp": "2026-03-08T13:34:06.167Z",
+    "apiType": "tts",
+    "responseTime": 3049,
+    "status": "success",
+    "originalText": "A can do a piece of work in 10 days and B can do the same work in 15 days. If they work together, in how many days will they complete the work?"
+  },
+  {
+    "requestId": "6fd4bc4e-a95d-4bd1-8059-bfeba2c736f3",
+    "interactionId": "6fd4bc4e-a95d-4bd1-8059-bfeba2c736f3",
+    "timestamp": "2026-03-08T13:34:03.078Z",
+    "apiType": "chat",
+    "responseTime": 11221,
+    "status": "success"
+  },
+  {
+    "requestId": "f0463866-5761-471e-a34f-2ca583b750df",
+    "timestamp": "2026-03-08T13:34:03.064Z",
+    "apiType": "tts",
+    "responseTime": 2901,
+    "status": "success",
+    "originalText": "A can do a piece of work in 10 days and B can do the same work in 15 days. How many days will they take to complete the work if they work together?"
+  },
+  {
+    "requestId": "2c24a25c-2d25-4009-95e1-85ec1401792a",
+    "interactionId": "2c24a25c-2d25-4009-95e1-85ec1401792a",
+    "timestamp": "2026-03-08T13:34:00.124Z",
+    "apiType": "chat",
+    "responseTime": 8274,
+    "status": "success"
+  },
+  {
+    "requestId": "4e88867f-c790-455e-9623-dce0f192613d",
+    "timestamp": "2026-03-08T13:33:39.136Z",
+    "apiType": "tts",
+    "responseTime": 3169,
+    "status": "success",
+    "originalText": "A can do a piece of work in 10 days and B can do the same work in 15 days. If they work together, in how many days will the work be completed?"
+  },
+  {
+    "requestId": "42151e58-c354-4884-960d-0817140e8304",
+    "interactionId": "42151e58-c354-4884-960d-0817140e8304",
+    "timestamp": "2026-03-08T13:33:35.960Z",
+    "apiType": "chat",
+    "responseTime": 9583,
+    "status": "success"
+  },
+  {
+    "requestId": "63a9d11d-daf3-4bf1-a6d2-c3fa06c082fc",
+    "timestamp": "2026-03-08T13:33:29.831Z",
+    "apiType": "tts",
+    "responseTime": 2940,
+    "status": "success",
+    "originalText": "12 men can complete a piece of work in 18 days. In how many days can 8 men complete the same piece of work?"
+  },
+  {
+    "requestId": "a4eebad1-02e9-4018-b8f4-521f8d180bcc",
+    "timestamp": "2026-03-08T13:33:28.559Z",
+    "apiType": "tts",
+    "responseTime": 4372,
+    "status": "success",
+    "originalText": "A is thrice as efficient as B. If A can complete a piece of work in 24 days, in how many days can B complete the same work?"
+  },
+  {
+    "requestId": "5d268a1e-bc4a-4663-9fdf-02c5a38228ce",
+    "timestamp": "2026-03-08T13:32:55.411Z",
+    "apiType": "tts",
+    "responseTime": 3389,
+    "status": "success",
+    "originalText": "A can do a piece of work in 20 days. B can do the same work in 30 days. A starts the work and works for 5 days. Then B joins A. In how many more days will the work be completed?"
+  },
+  {
+    "requestId": "0ff50a08-5e1d-44f8-8d01-2cbf71dc683d",
+    "timestamp": "2026-03-08T13:32:52.886Z",
+    "apiType": "tts",
+    "responseTime": 2809,
+    "status": "success",
+    "originalText": "A can do a piece of work in 10 days and B can do it in 15 days. How long will they take if they work together?"
+  },
+  {
+    "requestId": "9216e303-0ac4-4611-8ba4-f04a6b89aafd",
+    "timestamp": "2026-03-08T13:32:51.590Z",
+    "apiType": "tts",
+    "responseTime": 3326,
+    "status": "success",
+    "originalText": "A can do a piece of work in 10 days and B can do the same work in 15 days. If they work together, in how many days will the work be completed?"
+  },
+  {
+    "requestId": "343dbc34-c384-4cfa-9927-52bc5cd7d3d4",
+    "interactionId": "343dbc34-c384-4cfa-9927-52bc5cd7d3d4",
+    "timestamp": "2026-03-08T13:32:50.056Z",
+    "apiType": "chat",
+    "responseTime": 8305,
+    "status": "success"
+  },
+  {
+    "requestId": "a7209a3c-3c8b-450f-979c-0658258b0c8b",
+    "interactionId": "a7209a3c-3c8b-450f-979c-0658258b0c8b",
+    "timestamp": "2026-03-08T13:32:48.201Z",
+    "apiType": "chat",
+    "responseTime": 6479,
+    "status": "success"
+  },
+  {
+    "requestId": "4a22098d-b245-4862-8816-32ad7d628f54",
+    "timestamp": "2026-03-08T13:32:37.409Z",
+    "apiType": "tts",
+    "responseTime": 2372,
+    "status": "success",
+    "originalText": "What topic would you like the quiz to be about? You can type it or use your voice."
+  },
+  {
+    "requestId": "4ddacf26-1a86-44b7-8fdc-74e4c477cb61",
+    "interactionId": "1e02f319-dce9-4d48-a3d8-13752afa0130",
+    "timestamp": "2026-03-08T13:31:54.887Z",
+    "apiType": "tts",
+    "responseTime": 4379,
+    "status": "success",
+    "originalText": "AI is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, problem-solving, and perception. Its goal is to enable machines to perform tasks that typically require human intellect."
+  },
+  {
+    "requestId": "1e02f319-dce9-4d48-a3d8-13752afa0130",
+    "interactionId": "1e02f319-dce9-4d48-a3d8-13752afa0130",
+    "timestamp": "2026-03-08T13:31:50.494Z",
+    "apiType": "chat",
+    "responseTime": 2526,
+    "status": "success"
+  },
+  {
+    "requestId": "6baf68fa-ddd6-4048-8fd5-748b58cd6d72",
+    "interactionId": "b994e040-9840-40e5-926d-bd83d0124422",
+    "timestamp": "2026-03-08T11:29:43.007Z",
+    "apiType": "tts",
+    "responseTime": 1947,
+    "status": "success",
+    "originalText": "Hello! How can I help you?"
+  },
+  {
+    "requestId": "b994e040-9840-40e5-926d-bd83d0124422",
+    "interactionId": "b994e040-9840-40e5-926d-bd83d0124422",
+    "timestamp": "2026-03-08T11:29:41.054Z",
+    "apiType": "chat",
+    "responseTime": 1606,
+    "status": "success"
+  },
+  {
+    "requestId": "d67ed57e-4eec-4c98-92c2-fc6e6e5b99e3",
+    "interactionId": "c567b774-1e51-485b-b848-2ee43ab628cb",
+    "timestamp": "2026-03-08T10:34:37.386Z",
+    "apiType": "tts",
+    "responseTime": 1587,
+    "status": "success",
+    "originalText": "Sorry, I cannot help with that."
+  },
+  {
+    "requestId": "c567b774-1e51-485b-b848-2ee43ab628cb",
+    "interactionId": "c567b774-1e51-485b-b848-2ee43ab628cb",
+    "timestamp": "2026-03-08T10:34:35.772Z",
+    "apiType": "chat",
+    "responseTime": 2295,
+    "status": "success"
+  },
+  {
+    "requestId": "007dae11-b6fc-4425-bcea-8b28627ad352",
+    "interactionId": "007dae11-b6fc-4425-bcea-8b28627ad352",
+    "timestamp": "2026-03-08T10:01:05.725Z",
+    "apiType": "test",
+    "status": "success",
+    "note": "updated"
+  },
+  {
+    "requestId": "6c9ae2f1-13bc-428b-b1c8-7bda018b5b69",
+    "timestamp": "2026-03-08T09:34:12.476Z",
+    "apiType": "test",
+    "status": "success",
+    "note": "updated"
+  }
+]
